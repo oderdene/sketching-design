@@ -5,6 +5,7 @@
 5. Linked List Diagram (Холбоос жагсаалт)
 6. State
 7. Seq
-8. arch
-9. mindmap
-10. quadrant
+8. classs
+9. arch
+10. mindmap
+11. quadran
